@@ -1,0 +1,1 @@
+The `decode_message` function requires an image to be decoded and the color of the encoded pixels. 
