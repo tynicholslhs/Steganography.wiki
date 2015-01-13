@@ -1,0 +1,1 @@
+The `clear_image_of_color` function rewrites all pixels of the given image which are the given color into a color very close to the original. Specifically, it works like this: `new_color = (color[0] - 1, color[1] - 1, color[2] - 1)`. After the function executes it returns the number of pixels altered in the console.
